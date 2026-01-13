@@ -6,143 +6,145 @@
     <title>Ageng Prayogo Taekwondo Club</title>
 
     <!-- GOOGLE FONT -->
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar">
-    <div class="nav-brand">
-        <img src="1.png" alt="Logo APTC">
-        <span>Ageng Prayogo</span>
-    </div>
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <nav class="navbar">
+        <div class="brand">
+            <img src="1.png" alt="Logo">
+            <span>Ageng Prayogo</span>
+        </div>
 
-    <div class="nav-links">
-        <a href="#home">HOME</a>
-        <a href="#atlet">DATA ATLET</a>
-        <a href="#ujian">UJIAN</a>
-        <a href="#tanding">TANDING</a>
-    </div>
-</nav>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
 
-<!-- HERO / LANDING -->
+        <div class="menu" id="menu">
+            <a href="#home">Home</a>
+            <a href="#pelatih">Pelatih</a>
+            <a href="#asisten">Asisten</a>
+            <a href="#atlet">Atlet</a>
+            <a href="#ujian">Ujian</a>
+            <a href="#tanding">Tanding</a>
+        </div>
+    </nav>
+</header>
+
+<!-- ================= HERO ================= -->
 <section class="hero" id="home">
-    <div class="hero-box">
-        <img src="1.png" class="hero-logo" alt="Logo Club">
-
+    <div class="hero-content">
+        <img src="1.png" class="hero-logo" alt="Logo">
         <h1>AGENG PRAYOGO<br>TAEKWONDO CLUB</h1>
         <p>Membentuk Atlet Tangguh • Disiplin • Berprestasi</p>
 
-        <div class="hero-actions">
-            <a href="#atlet" class="btn primary">DATA ATLET</a>
-            <a href="#ujian" class="btn secondary">DAFTAR UJIAN</a>
-            <a href="#tanding" class="btn outline">DAFTAR TANDING</a>
+        <div class="hero-btn">
+            <a href="#atlet" class="btn gold">Data Atlet</a>
+            <a href="#ujian" class="btn outline">Daftar Ujian</a>
+            <a href="#tanding" class="btn outline">Daftar Tanding</a>
         </div>
     </div>
 </section>
 
-<!-- DATA ATLET -->
+<!-- ================= PELATIH ================= -->
+<section class="section" id="pelatih">
+    <h2>Data Pelatih</h2>
+    <div class="card-grid">
+        <div class="card leader">
+            <img src="1.png">
+            <h3>Muhammad Izzidin</h3>
+            <span class="badge gold">Pelatih Utama</span>
+            <div class="info">
+                <span>🥋 DAN 4</span>
+                <span>🏆 Kukkiwon</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= ASISTEN ================= -->
+<section class="section alt" id="asisten">
+    <h2>Data Asisten</h2>
+    <div class="card-grid">
+        <div class="card">
+            <img src="1.png">
+            <h3>Gembol Margembol</h3>
+            <span class="badge blue">Asisten</span>
+            <div class="info">
+                <span>🥋 DAN 2</span>
+                <span>🏆 Kukkiwon</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="1.png">
+            <h3>Labubuuu Abu</h3>
+            <span class="badge blue">Asisten</span>
+            <div class="info">
+                <span>🥋 DAN 1</span>
+                <span>🏆 Kukkiwon</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= ATLET ================= -->
 <section class="section" id="atlet">
-    <h2 class="section-title">DATA ATLET</h2>
-
-    <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Cari nama atlet...">
-    </div>
-
-    <div class="grid">
-
-        <!-- ATLET 1 -->
+    <h2>Data Atlet</h2>
+    <div class="card-grid">
         <div class="card">
-            <div class="card-head">
-                <img src="1.png">
-                <div>
-                    <h3>ANDI PRATAMA</h3>
-                    <span class="belt yellow">SABUK KUNING</span>
-                </div>
+            <img src="1.png">
+            <h3>Andi Pratama</h3>
+            <span class="badge gold">Sabuk Kuning</span>
+            <div class="info">
+                <span>🥇 2</span>
+                <span>🥈 1</span>
+                <span>🥉 1</span>
             </div>
-
-            <div class="medals">
-                <div class="medal gold">🥇<b>2</b><small>EMAS</small></div>
-                <div class="medal silver">🥈<b>1</b><small>PERAK</small></div>
-                <div class="medal bronze">🥉<b>1</b><small>PERUNGGU</small></div>
-            </div>
-
-            <div class="total">TOTAL MEDALI: <strong>4</strong></div>
         </div>
 
-        <!-- ATLET 2 -->
         <div class="card">
-            <div class="card-head">
-                <img src="1.png">
-                <div>
-                    <h3>SITI RAHMA</h3>
-                    <span class="belt blue">SABUK BIRU</span>
-                </div>
+            <img src="1.png">
+            <h3>Siti Rahma</h3>
+            <span class="badge blue">Sabuk Biru</span>
+            <div class="info">
+                <span>🥇 1</span>
+                <span>🥈 2</span>
+                <span>🥉 1</span>
             </div>
-
-            <div class="medals">
-                <div class="medal gold">🥇<b>1</b><small>EMAS</small></div>
-                <div class="medal silver">🥈<b>2</b><small>PERAK</small></div>
-                <div class="medal bronze">🥉<b>1</b><small>PERUNGGU</small></div>
-            </div>
-
-            <div class="total">TOTAL MEDALI: <strong>4</strong></div>
         </div>
-
-        <!-- ATLET 3 -->
-        <div class="card">
-            <div class="card-head">
-                <img src="1.png">
-                <div>
-                    <h3>BUDI SANTOSO</h3>
-                    <span class="belt yellow">SABUK KUNING</span>
-                </div>
-            </div>
-
-            <div class="medals">
-                <div class="medal gold">🥇<b>0</b><small>EMAS</small></div>
-                <div class="medal silver">🥈<b>1</b><small>PERAK</small></div>
-                <div class="medal bronze">🥉<b>2</b><small>PERUNGGU</small></div>
-            </div>
-
-            <div class="total">TOTAL MEDALI: <strong>3</strong></div>
-        </div>
-
     </div>
 </section>
 
-<!-- UJIAN -->
+<!-- ================= UJIAN ================= -->
 <section class="section alt" id="ujian">
-    <h2 class="section-title">DAFTAR UJIAN</h2>
-    <p>Pendaftaran ujian kenaikan tingkat atlet</p>
-    <a class="btn primary">DAFTAR SEKARANG</a>
+    <h2>Daftar Ujian</h2>
+    <a href="#" class="btn gold">Submit Ujian</a>
 </section>
 
-<!-- TANDING -->
+<!-- ================= TANDING ================= -->
 <section class="section" id="tanding">
-    <h2 class="section-title">DAFTAR TANDING</h2>
-    <p>Pendaftaran kejuaraan & sparring</p>
-    <a class="btn secondary">IKUTI TANDING</a>
+    <h2>Daftar Tanding</h2>
+    <a href="#" class="btn gold">Submit Tanding</a>
 </section>
 
-<!-- FOOTER -->
+<!-- ================= FOOTER ================= -->
 <footer class="footer">
-    © 2026 AGENG PRAYOGO TAEKWONDO CLUB
+    © 2026 Ageng Prayogo Taekwondo Club
 </footer>
 
 <script>
-const searchInput = document.getElementById("searchInput");
-const cards = document.querySelectorAll(".card");
+const hamburger = document.getElementById("hamburger");
+const menu = document.getElementById("menu");
 
-searchInput.addEventListener("keyup", () => {
-    const value = searchInput.value.toLowerCase();
-    cards.forEach(card => {
-        const name = card.querySelector("h3").innerText.toLowerCase();
-        card.style.display = name.includes(value) ? "block" : "none";
-    });
-});
+hamburger.onclick = () => {
+    menu.classList.toggle("show");
+};
 </script>
 
 </body>
