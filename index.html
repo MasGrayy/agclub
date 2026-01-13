@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ageng Prayogo Taekwondo Club</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-brand">
+        <img src="1.png" alt="Logo APTC">
+        <span>Ageng Prayogo</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="#home">HOME</a>
+        <a href="#atlet">DATA ATLET</a>
+        <a href="#ujian">UJIAN</a>
+        <a href="#tanding">TANDING</a>
+    </div>
+</nav>
+
+<!-- HERO / LANDING -->
+<section class="hero" id="home">
+    <div class="hero-box">
+        <img src="1.png" class="hero-logo" alt="Logo Club">
+
+        <h1>AGENG PRAYOGO<br>TAEKWONDO CLUB</h1>
+        <p>Membentuk Atlet Tangguh • Disiplin • Berprestasi</p>
+
+        <div class="hero-actions">
+            <a href="#atlet" class="btn primary">DATA ATLET</a>
+            <a href="#ujian" class="btn secondary">DAFTAR UJIAN</a>
+            <a href="#tanding" class="btn outline">DAFTAR TANDING</a>
+        </div>
+    </div>
+</section>
+
+<!-- DATA ATLET -->
+<section class="section" id="atlet">
+    <h2 class="section-title">DATA ATLET</h2>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Cari nama atlet...">
+    </div>
+
+    <div class="grid">
+
+        <!-- ATLET 1 -->
+        <div class="card">
+            <div class="card-head">
+                <img src="1.png">
+                <div>
+                    <h3>ANDI PRATAMA</h3>
+                    <span class="belt yellow">SABUK KUNING</span>
+                </div>
+            </div>
+
+            <div class="medals">
+                <div class="medal gold">🥇<b>2</b><small>EMAS</small></div>
+                <div class="medal silver">🥈<b>1</b><small>PERAK</small></div>
+                <div class="medal bronze">🥉<b>1</b><small>PERUNGGU</small></div>
+            </div>
+
+            <div class="total">TOTAL MEDALI: <strong>4</strong></div>
+        </div>
+
+        <!-- ATLET 2 -->
+        <div class="card">
+            <div class="card-head">
+                <img src="1.png">
+                <div>
+                    <h3>SITI RAHMA</h3>
+                    <span class="belt blue">SABUK BIRU</span>
+                </div>
+            </div>
+
+            <div class="medals">
+                <div class="medal gold">🥇<b>1</b><small>EMAS</small></div>
+                <div class="medal silver">🥈<b>2</b><small>PERAK</small></div>
+                <div class="medal bronze">🥉<b>1</b><small>PERUNGGU</small></div>
+            </div>
+
+            <div class="total">TOTAL MEDALI: <strong>4</strong></div>
+        </div>
+
+        <!-- ATLET 3 -->
+        <div class="card">
+            <div class="card-head">
+                <img src="1.png">
+                <div>
+                    <h3>BUDI SANTOSO</h3>
+                    <span class="belt yellow">SABUK KUNING</span>
+                </div>
+            </div>
+
+            <div class="medals">
+                <div class="medal gold">🥇<b>0</b><small>EMAS</small></div>
+                <div class="medal silver">🥈<b>1</b><small>PERAK</small></div>
+                <div class="medal bronze">🥉<b>2</b><small>PERUNGGU</small></div>
+            </div>
+
+            <div class="total">TOTAL MEDALI: <strong>3</strong></div>
+        </div>
+
+    </div>
+</section>
+
+<!-- UJIAN -->
+<section class="section alt" id="ujian">
+    <h2 class="section-title">DAFTAR UJIAN</h2>
+    <p>Pendaftaran ujian kenaikan tingkat atlet</p>
+    <a class="btn primary">DAFTAR SEKARANG</a>
+</section>
+
+<!-- TANDING -->
+<section class="section" id="tanding">
+    <h2 class="section-title">DAFTAR TANDING</h2>
+    <p>Pendaftaran kejuaraan & sparring</p>
+    <a class="btn secondary">IKUTI TANDING</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    © 2026 AGENG PRAYOGO TAEKWONDO CLUB
+</footer>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+const cards = document.querySelectorAll(".card");
+
+searchInput.addEventListener("keyup", () => {
+    const value = searchInput.value.toLowerCase();
+    cards.forEach(card => {
+        const name = card.querySelector("h3").innerText.toLowerCase();
+        card.style.display = name.includes(value) ? "block" : "none";
+    });
+});
+</script>
+
+</body>
+</html>

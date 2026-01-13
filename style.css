@@ -1,0 +1,222 @@
+:root {
+    --bg: #020617;
+    --card: rgba(255,255,255,0.06);
+    --glass: rgba(255,255,255,0.12);
+    --gold: #facc15;
+    --blue: #3b82f6;
+    --text: #e5e7eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at top, #111827, var(--bg));
+    color: var(--text);
+    font-family: "Inter", sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    position: sticky;
+    top: 12px;
+    margin: 12px;
+    padding: 14px 22px;
+    border-radius: 18px;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(14px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 999;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 26px;
+    color: var(--gold);
+}
+
+.nav-brand img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+}
+
+.nav-links a {
+    margin-left: 18px;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 1.5px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background:
+        radial-gradient(circle at top, rgba(250,204,21,0.25), transparent 40%),
+        linear-gradient(180deg, #000000, #020617);
+}
+
+.hero-box {
+    text-align: center;
+    padding: 50px 24px;
+    border-radius: 28px;
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 0 60px rgba(250,204,21,0.15);
+}
+
+.hero-logo {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(36px, 6vw, 56px);
+    letter-spacing: 3px;
+    color: var(--gold);
+}
+
+.hero p {
+    opacity: 0.85;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+.btn {
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.primary { background: var(--gold); color: black; }
+.secondary { background: var(--blue); color: white; }
+.outline { border: 2px solid var(--gold); color: var(--gold); }
+
+.hero-actions {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* SECTION */
+.section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section.alt {
+    background: #020617;
+}
+
+.section-title {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 34px;
+    letter-spacing: 3px;
+}
+
+/* SEARCH */
+.search-box {
+    max-width: 420px;
+    margin: 20px auto;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 16px;
+    border: none;
+    background: var(--card);
+    color: white;
+}
+
+/* GRID & CARD */
+.grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    gap: 22px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+    background: var(--card);
+    padding: 22px;
+    border-radius: 22px;
+    backdrop-filter: blur(12px);
+}
+
+.card-head {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.card-head img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 3px solid var(--gold);
+}
+
+.card h3 {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+/* BELT */
+.belt {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.yellow { background: var(--gold); color: black; }
+.blue { background: var(--blue); color: white; }
+
+/* MEDAL */
+.medals {
+    display: flex;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.medal {
+    flex: 1;
+    padding: 14px;
+    border-radius: 16px;
+    text-align: center;
+    font-weight: bold;
+    color: black;
+}
+
+.gold { background: linear-gradient(135deg, #fde047, #facc15); }
+.silver { background: linear-gradient(135deg, #e5e7eb, #9ca3af); }
+.bronze { background: linear-gradient(135deg, #f59e0b, #b45309); }
+
+/* FOOTER */
+.footer {
+    padding: 24px;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    background: black;
+}
